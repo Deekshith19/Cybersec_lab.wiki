@@ -18,3 +18,8 @@ Configuring Splunk Forwarder in VM OS:
 ![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/3f312693-e91d-419d-bead-8fb0ca4370c0)
 
 ![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/b51ffb84-d643-4060-bdb9-a99b0d0b3d02)
+
+
+Sending Logs to Splunk Enterprise:
+
+![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/5272c78f-59a6-486b-bbb3-b6aa27419864)

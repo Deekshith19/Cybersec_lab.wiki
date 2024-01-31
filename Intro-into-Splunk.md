@@ -54,5 +54,15 @@ It is tools that help you discover and analyse the data, will be grouped in 5 ca
 ### 8.Creating Reports Customize the report using visualization trick and statistics charts
 ![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/c5348ba7-45ab-47ca-b160-08630098fb1c)
 
-![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/23ae877d-1a54-4bce-a275-1040420d85af)
 
+
+### 9. Creating Dashboards Creating new dashboard for User
+![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/896431fc-ae8c-4c2b-a198-e3b640c3750c)
+
+
+
+### 10.Dashboard Studio Classic Dashboard
+
+![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/66783450-70df-4053-a2fb-ade82b8ab9fb)
+
+![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/ec581d48-8154-402d-a9e5-1f01483163a4)

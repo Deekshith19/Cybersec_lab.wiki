@@ -128,11 +128,10 @@ As we open Wazuh server, it will show all the vulnerabilities after scanning the
 
 Here is the graphical representation of all vulnerabilities and no. of vulnerabilities in terms of severity
 
-![image](https://github.com/jayshah17/Implementation-of-Cyber-Security-Lab/assets/76842630/ff5a7c1e-4b9b-464f-96f4-759cf0d53cbd)
+![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/82525b81-7232-4da3-ba1b-e19db0c4f7de)
 
-If we click the critical vulnerability, we will able to analyse
 
-![image](https://github.com/jayshah17/Implementation-of-Cyber-Security-Lab/assets/76842630/6b47b86a-c72f-4a4d-af4e-a0916748a2bf)
+If we click the critical vulnerability, we will able to analyse![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/08374daf-b776-4e9a-afc4-f9e44bf857b0)
 
 We have analysed Windows 11 also which is having 
 
@@ -147,11 +146,10 @@ CVE (common vulnerability and exposure) doesn’t only include the malicious sof
 
 We can navigate to Mitre Attack
 
-![image](https://github.com/jayshah17/Implementation-of-Cyber-Security-Lab/assets/76842630/fffb5988-8b96-4c71-9edd-a406f9eb01fc)
+![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/f0d9819a-885f-49b5-9d55-1f0805168855)
 
 We can view Security Events as performing any authentication failure 
-
-![image](https://github.com/jayshah17/Implementation-of-Cyber-Security-Lab/assets/76842630/6be6a69e-e507-49ef-b077-8f4559a882f1)
+![image](https://github.com/Deekshith19/Cybersec_lab/assets/56424454/a83773f5-4b79-433d-8710-ab63f489b043)
 
 # Wazuh - Open Source Security Platform
 
